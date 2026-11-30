@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "agent-reach": {
+      "source": "ootto-ai/claude-content-skills",
+      "commit": "691875ac3eafaf84ec0bdb0283728c85d2cb3413",
+      "sourceType": "github",
+      "skillPath": "skills/agent-reach/SKILL.md",
+      "computedHash": "430217a0d5520181c42d82ace06372f308676f956f833d0c5da85e7b4ae5a458"
+    }
+  }
+}
